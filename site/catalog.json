@@ -53,6 +53,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Bresser Weather",
+              "description": "Scan Bresser 868 MHz weather stations",
+              "author": "tulpe",
+              "authorUrl": "https://github.com/tulpe",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/bresser_weather",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/vindolin/flipperzero-bresser-weather",
+              "links": {
+                "official": "https://lab.flipper.net/apps/bresser_weather",
+                "github": "https://github.com/vindolin/flipperzero-bresser-weather",
+                "community": ""
+              }
+            },
+            {
+              "section": "Sub-GHz",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "D-STAR Hotspot",
               "description": "D-STAR hotspot and monitor on the Flipper's own radio",
               "author": "jdmills",
@@ -85,6 +106,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/esubghz_chat",
                 "github": "https://github.com/xMasterX/all-the-plugins/blob/-/apps_source_code/esubghz_chat",
+                "community": ""
+              }
+            },
+            {
+              "section": "Sub-GHz",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "EverBlu Water Meter Reader",
+              "description": "Read your own Itron EverBlu Cyble water meter over 433 MHz.",
+              "author": "tpmodding",
+              "authorUrl": "https://github.com/tpmodding",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/everblu_reader",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/tpmodding/everblu-water-meter-reader",
+              "links": {
+                "official": "https://lab.flipper.net/apps/everblu_reader",
+                "github": "https://github.com/tpmodding/everblu-water-meter-reader",
                 "community": ""
               }
             },
@@ -190,6 +232,48 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/hc11_modem",
                 "github": "https://github.com/Giraut/flipper_zero_hc11_wireless_modem",
+                "community": ""
+              }
+            },
+            {
+              "section": "Sub-GHz",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "LBJ Receiver",
+              "description": "Receiver for China Railway LBJ train approach warnings (821.2375 MHz, POCSAG 1200). Receive only.",
+              "author": "shauntsung",
+              "authorUrl": "https://github.com/shauntsung",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/lbj_receiver",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/shauntsung/lbj_receiver",
+              "links": {
+                "official": "https://lab.flipper.net/apps/lbj_receiver",
+                "github": "https://github.com/shauntsung/lbj_receiver",
+                "community": ""
+              }
+            },
+            {
+              "section": "Sub-GHz",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "LoRa Detect",
+              "description": "Receive-only LoRa activity and mesh packet viewer",
+              "author": "Paul Timmins and Codex",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/lora_detect_rx",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/PaulTimmins/Flipper-LoRa-Detect-RX/blob/-/app",
+              "links": {
+                "official": "https://lab.flipper.net/apps/lora_detect_rx",
+                "github": "https://github.com/PaulTimmins/Flipper-LoRa-Detect-RX/blob/-/app",
                 "community": ""
               }
             },
@@ -726,6 +810,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/h10301_writer",
                 "github": "https://github.com/Zacvr/h10301_writer",
+                "community": ""
+              }
+            },
+            {
+              "section": "RFID",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Proxmark5",
+              "description": "Run a Proxmark5 from the Flipper over the CEP port",
+              "author": "Rfid Research Group",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/proxmark5",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/RfidResearchGroup/Proxmark5_FlipperZero_FAP",
+              "links": {
+                "official": "https://lab.flipper.net/apps/proxmark5",
+                "github": "https://github.com/RfidResearchGroup/Proxmark5_FlipperZero_FAP",
                 "community": ""
               }
             },
@@ -1355,6 +1460,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "NFC Sniff",
+              "description": "A Flipper Zero app for sniffing ISO/IEC 14443-A, ISO/IEC 14443-B, ISO/IEC 15693 and FeliCa traffic",
+              "author": "Torron",
+              "authorUrl": "https://github.com/Torron",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/nfc_sniff",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/zinongli/NFC_Sniff",
+              "links": {
+                "official": "https://lab.flipper.net/apps/nfc_sniff",
+                "github": "https://github.com/zinongli/NFC_Sniff",
+                "community": ""
+              }
+            },
+            {
+              "section": "NFC",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "NFC Stock Manager",
               "description": "Manage inventory items via NFC tags",
               "author": "Endika",
@@ -1502,6 +1628,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Reader for AirTag",
+              "description": "Read and decode the NFC tag of an AirTag or other Find My item",
+              "author": "Kryptoxic",
+              "authorUrl": "https://github.com/Kryptoxic",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/airtag_reader",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Kryptoxic/AirtagReader",
+              "links": {
+                "official": "https://lab.flipper.net/apps/airtag_reader",
+                "github": "https://github.com/Kryptoxic/AirtagReader",
+                "community": ""
+              }
+            },
+            {
+              "section": "NFC",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Seader",
               "description": "Allows for reading credential from HID iClass, iClass SE, Desfire EV1/EV2, and Seos",
               "author": "bettse",
@@ -1576,6 +1723,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/specter",
                 "github": "https://github.com/at0m-b0mb/Specter-FlipperZero",
+                "community": ""
+              }
+            },
+            {
+              "section": "NFC",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Spool Reader for Bambu",
+              "description": "Shows a Bambu Lab spool's filament type and color from its RFID tag",
+              "author": "alustig",
+              "authorUrl": "https://github.com/alustig",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/bambu_spool",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/alustig/flipper-spool-reader-for-bambu",
+              "links": {
+                "official": "https://lab.flipper.net/apps/bambu_spool",
+                "github": "https://github.com/alustig/flipper-spool-reader-for-bambu",
                 "community": ""
               }
             },
@@ -2016,6 +2184,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "IR Code Catcher",
+              "description": "Universal remote you can pause. Browse through every code it sent and save the one that worked to a remote.",
+              "author": "vkjellander",
+              "authorUrl": "https://github.com/vkjellander",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/ir_catcher",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/vkjellander/ir_catcher",
+              "links": {
+                "official": "https://lab.flipper.net/apps/ir_catcher",
+                "github": "https://github.com/vkjellander/ir_catcher",
+                "community": ""
+              }
+            },
+            {
+              "section": "Infrared",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "IR Pad",
               "description": "Customizable portrait IR remote with an on-device editor.",
               "author": "tbelbek",
@@ -2048,6 +2237,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/ir_raw_edit",
                 "github": "https://github.com/Lechnio/IR-RAW-Edit",
+                "community": ""
+              }
+            },
+            {
+              "section": "Infrared",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "IR School",
+              "description": "Point a remote at your Flipper and learn what it sends",
+              "author": "Baris Mert",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/ir_school",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/barismert98/ir-school",
+              "links": {
+                "official": "https://lab.flipper.net/apps/ir_school",
+                "github": "https://github.com/barismert98/ir-school",
                 "community": ""
               }
             },
@@ -2268,6 +2478,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Remote Doctor",
+              "description": "Check if an infrared remote is healthy, listen-only",
+              "author": "Baris Mert",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/remote_doctor",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/barismert98/remote-doctor",
+              "links": {
+                "official": "https://lab.flipper.net/apps/remote_doctor",
+                "github": "https://github.com/barismert98/remote-doctor",
+                "community": ""
+              }
+            },
+            {
+              "section": "Infrared",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Roku App",
               "description": "Control your Roku TV from one interface",
               "author": "Sifi11",
@@ -2300,6 +2531,48 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/samsung_ac_remote",
                 "github": "https://github.com/dappermint/samsung-ac-remote-flipper-app",
+                "community": ""
+              }
+            },
+            {
+              "section": "Infrared",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Smart IR Remote",
+              "description": "Smart universal IR remote (TV, audio, projector, set-top box): scan by code family, identify, save the full remote",
+              "author": "bcanata",
+              "authorUrl": "https://github.com/bcanata",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/uni_ir",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/bcanata/flipper-smart-ir-remote",
+              "links": {
+                "official": "https://lab.flipper.net/apps/uni_ir",
+                "github": "https://github.com/bcanata/flipper-smart-ir-remote",
+                "community": ""
+              }
+            },
+            {
+              "section": "Infrared",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "SweetIR",
+              "description": "A cute remote for your televisions.",
+              "author": "SweetPalma",
+              "authorUrl": "https://github.com/SweetPalma",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/sweetir",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/sweetpalma/sweetir",
+              "links": {
+                "official": "https://lab.flipper.net/apps/sweetir",
+                "github": "https://github.com/sweetpalma/sweetir",
                 "community": ""
               }
             },
@@ -3016,6 +3289,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "AirRounds",
+              "description": "Passive, receive-only Wi-Fi capture for Flipper Zero and the ESP32-S2 Wi-Fi Devboard.",
+              "author": "Pavel Zaitsau",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/airrounds",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/pavelzaitsau/airrounds/blob/-/flipper",
+              "links": {
+                "official": "https://lab.flipper.net/apps/airrounds",
+                "github": "https://github.com/pavelzaitsau/airrounds/blob/-/flipper",
+                "community": ""
+              }
+            },
+            {
+              "section": "GPIO",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Atari SIO Emulator",
               "description": "Atari 8-bit computer SIO peripheral emulator",
               "author": "cepetr",
@@ -3027,6 +3321,48 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/sio2flip",
                 "github": "https://github.com/cepetr/sio2flip",
+                "community": ""
+              }
+            },
+            {
+              "section": "GPIO",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Atomic Oracle",
+              "description": "Radiation monitor + true random yes/no oracle and dice from radioactive decay. Retro terminal UI, analog gauge, self-test.",
+              "author": "jfoboss",
+              "authorUrl": "https://github.com/jfoboss",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/atomic_oracle",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/jfoboss/flipper-atomic-oracle",
+              "links": {
+                "official": "https://lab.flipper.net/apps/atomic_oracle",
+                "github": "https://github.com/jfoboss/flipper-atomic-oracle",
+                "community": ""
+              }
+            },
+            {
+              "section": "GPIO",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "ATS-Mini Remote",
+              "description": "Control an ATS-Mini receiver over Wi-Fi via the Wi-Fi devboard",
+              "author": "speculatrix",
+              "authorUrl": "https://github.com/speculatrix",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/ats_mini_remote",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/speculatrix/flipper_mini_ats/blob/-/flipper_app",
+              "links": {
+                "official": "https://lab.flipper.net/apps/ats_mini_remote",
+                "github": "https://github.com/speculatrix/flipper_mini_ats/blob/-/flipper_app",
                 "community": ""
               }
             },
@@ -3300,6 +3636,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/fencing_testbox",
                 "github": "https://github.com/aarjaneiro/fencing_testbox",
+                "community": ""
+              }
+            },
+            {
+              "section": "GPIO",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Finscope",
+              "description": "Logic analyzer for the Finscope web page: 8 digital channels with edge timestamps and one analog input over USB",
+              "author": "Finscope contributors",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/finscope",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Re11oy/finscope/blob/-/flipper",
+              "links": {
+                "official": "https://lab.flipper.net/apps/finscope",
+                "github": "https://github.com/Re11oy/finscope/blob/-/flipper",
                 "community": ""
               }
             },
@@ -3993,6 +4350,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/ghouls",
                 "github": "https://github.com/jblanked/Ghouls-Flipper",
+                "community": ""
+              }
+            },
+            {
+              "section": "GPIO",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "GotchiFlip",
+              "description": "ESP32 Wi-Fi handshake and PMKID capture for Flipper Zero",
+              "author": "kyotoplaya",
+              "authorUrl": "https://github.com/kyotoplaya",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/gotchiflip",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/kyotoplaya/gotchiflip/blob/-/flipper_app",
+              "links": {
+                "official": "https://lab.flipper.net/apps/gotchiflip",
+                "github": "https://github.com/kyotoplaya/gotchiflip/blob/-/flipper_app",
                 "community": ""
               }
             },
@@ -5345,6 +5723,27 @@
               "section": "USB",
               "subsection": "",
               "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "BadUSB MSC",
+              "description": "BadUSB scripts and isolated USB Mass Storage",
+              "author": "ZombieDolphin",
+              "authorUrl": "https://github.com/ZombieDolphin",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/badusb_msc",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/ZombieDolphin/BadUSB_MSC",
+              "links": {
+                "official": "https://lab.flipper.net/apps/badusb_msc",
+                "github": "https://github.com/ZombieDolphin/BadUSB_MSC",
+                "community": ""
+              }
+            },
+            {
+              "section": "USB",
+              "subsection": "",
+              "sourceBadges": [
                 "community",
                 "official"
               ],
@@ -6012,6 +6411,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Archanoid Chess",
+              "description": "Beautiful chess: Prevo-Nano engine, 9 opponents, clocks, board editor, analysis, QR export and online play between two Flippers.",
+              "author": "Prevo128",
+              "authorUrl": "https://github.com/Prevo128",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/archanoid_chess",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Prevo128/archanoid-chess",
+              "links": {
+                "official": "https://lab.flipper.net/apps/archanoid_chess",
+                "github": "https://github.com/Prevo128/archanoid-chess",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Ardudrivin",
               "description": "Race game ported to Flipper Zero.",
               "author": "@apfxtech",
@@ -6170,6 +6590,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/beepback",
                 "github": "https://github.com/h4sw5q2wr9-byte/BEEPBACK",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "BitPal",
+              "description": "A 90s-style virtual pet. Hatch it, feed it, play with it, clean up after it and watch it grow up.",
+              "author": "GeekyDad4",
+              "authorUrl": "https://github.com/GeekyDad4",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/bitpal",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/GeekyDad4/BitPal",
+              "links": {
+                "official": "https://lab.flipper.net/apps/bitpal",
+                "github": "https://github.com/GeekyDad4/BitPal",
                 "community": ""
               }
             },
@@ -6537,6 +6978,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Deal With It",
+              "description": "Random harmless insults fed by OK, IR or Sub-GHz entropy. Deal with it.",
+              "author": "Endika",
+              "authorUrl": "https://github.com/Endika",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/flipper_deal_with_it",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Endika/flipper-deal-with-it",
+              "links": {
+                "official": "https://lab.flipper.net/apps/flipper_deal_with_it",
+                "github": "https://github.com/Endika/flipper-deal-with-it",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Decision Maker",
               "description": "Spin a roulette to pick a random option for you.",
               "author": "jacki",
@@ -6685,6 +7147,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Duskwick",
+              "description": "Lantern-lit action RPG: open island, dungeons, bosses, a story with choices.",
+              "author": "Dusk Engineering",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/lanternfall",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/DuskEngServices/lanternfall-flipper",
+              "links": {
+                "official": "https://lab.flipper.net/apps/lanternfall",
+                "github": "https://github.com/DuskEngServices/lanternfall-flipper",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Elementis Zeta",
               "description": "Creature-collecting RPG with 4-level grayscale, 4 languages and an IR link",
               "author": "Daniel Jahziel",
@@ -6696,6 +7179,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/elementis_zeta",
                 "github": "https://github.com/jahziel1/Elementis-Zeta/blob/-/nucleo",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Elementle",
+              "description": "Guess the mystery element from five clues, with a new one every day.",
+              "author": "smplesco",
+              "authorUrl": "https://github.com/smplesco",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/elementle",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/smplesco/elementle-flipper",
+              "links": {
+                "official": "https://lab.flipper.net/apps/elementle",
+                "github": "https://github.com/smplesco/elementle-flipper",
                 "community": ""
               }
             },
@@ -7043,6 +7547,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Georgian Joker",
+              "description": "The Georgian trick-taking card game: a full 24-deal pulka against three AI players",
+              "author": "@georgegach",
+              "authorUrl": "https://github.com/georgegach",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/jokeri",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/georgegach/Flipper.Jokeri",
+              "links": {
+                "official": "https://lab.flipper.net/apps/jokeri",
+                "github": "https://github.com/georgegach/Flipper.Jokeri",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Grimoire",
               "description": "A pendulum, a sigil, a talisman and a wand for the Flipper Zero",
               "author": "rseufert",
@@ -7316,27 +7841,6 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
-              "name": "Lanternfall",
-              "description": "Lantern-lit action RPG: procedural island, villages, day and night, storms.",
-              "author": "Dusk Engineering",
-              "authorUrl": "",
-              "rating": "",
-              "officialUrl": "https://lab.flipper.net/apps/lanternfall",
-              "communityUrl": "",
-              "repoUrl": "https://github.com/DuskEngServices/lanternfall-flipper",
-              "links": {
-                "official": "https://lab.flipper.net/apps/lanternfall",
-                "github": "https://github.com/DuskEngServices/lanternfall-flipper",
-                "community": ""
-              }
-            },
-            {
-              "section": "Games",
-              "subsection": "",
-              "sourceBadges": [
-                "official"
-              ],
-              "sourceIcons": "🏛️",
               "name": "Laser Tag",
               "description": "Laser Tag game for Flipper Zero",
               "author": "@RocketGod-git & @jamisonderek",
@@ -7390,6 +7894,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/lifecounter",
                 "github": "https://github.com/antsy/Lifecounter",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Loteria Zero",
+              "description": "Mexican Loteria caller for Flipper Zero with 54 cards and original rhymes.",
+              "author": "databrainsco",
+              "authorUrl": "https://github.com/databrainsco",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/loteria_zero",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/databrainsco/Loteria_Zero",
+              "links": {
+                "official": "https://lab.flipper.net/apps/loteria_zero",
+                "github": "https://github.com/databrainsco/Loteria_Zero",
                 "community": ""
               }
             },
@@ -7779,6 +8304,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Push/Fold",
+              "description": "Heads-up hold'em preflop charts and drill: push/fold at 5-15bb, solved charts at 20-40bb",
+              "author": "xnl-h4ck3r",
+              "authorUrl": "https://github.com/xnl-h4ck3r",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/pushfold",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/xnl-h4ck3r/flipper",
+              "links": {
+                "official": "https://lab.flipper.net/apps/pushfold",
+                "github": "https://github.com/xnl-h4ck3r/flipper",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Quadrastic",
               "description": "Quadrastic is a simple addicting game inspired by the Arduboy game of the same name",
               "author": "@ivanbarsukov",
@@ -7902,6 +8448,27 @@
               "section": "Games",
               "subsection": "",
               "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Real DOOM",
+              "description": "Real Doom engine running from RAM, made from your own doom1.wad",
+              "author": "HedgDifuse",
+              "authorUrl": "https://github.com/HedgDifuse",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/real_doom",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/HedgDifuse/flipper-doom",
+              "links": {
+                "official": "https://lab.flipper.net/apps/real_doom",
+                "github": "https://github.com/HedgDifuse/flipper-doom",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
                 "community",
                 "official"
               ],
@@ -7918,6 +8485,27 @@
                 "official": "https://lab.flipper.net/apps/reversi",
                 "github": "https://github.com/xMasterX/all-the-plugins/blob/-/apps_source_code/reversi",
                 "community": "https://github.com/dimat/flipperzero-reversi"
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Rock Paper Psychic",
+              "description": "Rock paper scissors against a Flipper that learns your habits",
+              "author": "Dofeyna",
+              "authorUrl": "https://github.com/Dofeyna",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/rock_paper_psychic",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Dofeyna/rock-paper-psychic",
+              "links": {
+                "official": "https://lab.flipper.net/apps/rock_paper_psychic",
+                "github": "https://github.com/Dofeyna/rock-paper-psychic",
+                "community": ""
               }
             },
             {
@@ -8496,6 +9084,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Underclock",
+              "description": "A turn-based scrapyard roguelike. Dodge artillery, break walls and fight six bosses.",
+              "author": "lazerduck",
+              "authorUrl": "https://github.com/lazerduck",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/underclock",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/lazerduck/underclock",
+              "links": {
+                "official": "https://lab.flipper.net/apps/underclock",
+                "github": "https://github.com/lazerduck/underclock",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Vexed",
               "description": "Vexed - classic Palm.OS puzzle game",
               "author": "Dominik Dzienia",
@@ -8517,6 +9126,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Vice Link",
+              "description": "Offline companion and VISE dashboard via USB or Bluetooth LE",
+              "author": "Crepach",
+              "authorUrl": "https://github.com/Crepach",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/vicelink",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Crepach/VICE-link/blob/-/flipper",
+              "links": {
+                "official": "https://lab.flipper.net/apps/vicelink",
+                "github": "https://github.com/Crepach/VICE-link/blob/-/flipper",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Video Poker",
               "description": "Video poker is a casino game based on five-card draw poker",
               "author": "@PixlEmly",
@@ -8528,6 +9158,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/videopoker",
                 "github": "https://github.com/xMasterX/all-the-plugins/blob/-/apps_source_code/videopoker",
+                "community": ""
+              }
+            },
+            {
+              "section": "Games",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "VMZero",
+              "description": "Dreamcast VMU Emulator",
+              "author": "Brendan McCollam",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/vmzero",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/bjmc/vmzero",
+              "links": {
+                "official": "https://lab.flipper.net/apps/vmzero",
+                "github": "https://github.com/bjmc/vmzero",
                 "community": ""
               }
             },
@@ -8947,6 +9598,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "MIDI Player",
+              "description": "Play MIDI files through the built-in speaker",
+              "author": "Aspenini",
+              "authorUrl": "https://github.com/Aspenini",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/midi_player",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Aspenini/Flipper-Zero-MIDI-Player",
+              "links": {
+                "official": "https://lab.flipper.net/apps/midi_player",
+                "github": "https://github.com/Aspenini/Flipper-Zero-MIDI-Player",
+                "community": ""
+              }
+            },
+            {
+              "section": "Media",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Morse Code",
               "description": "Simple Morse Code parser",
               "author": "@wh00hw & @xMasterX",
@@ -9126,6 +9798,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/text2sam",
                 "github": "https://github.com/xMasterX/all-the-plugins/blob/-/apps_source_code/flipperzero-text2sam",
+                "community": ""
+              }
+            },
+            {
+              "section": "Media",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Toccata",
+              "description": "Bach, Toccata and Fugue in D minor, BWV 565",
+              "author": "X-Manu",
+              "authorUrl": "https://github.com/X-Manu",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/toccata",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/x-manu/flipper/blob/-/toccata",
+              "links": {
+                "official": "https://lab.flipper.net/apps/toccata",
+                "github": "https://github.com/x-manu/flipper/blob/-/toccata",
                 "community": ""
               }
             },
@@ -9356,6 +10049,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "_PassVault",
+              "description": "CK42X.com encrypted password vault with a D-pad combo lock, password generator and opt-in HID typing.",
+              "author": "CK42X",
+              "authorUrl": "https://github.com/CK42X",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/ck42x_passvault",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/lordbuffcloud/flipper-ck42x-passvault",
+              "links": {
+                "official": "https://lab.flipper.net/apps/ck42x_passvault",
+                "github": "https://github.com/lordbuffcloud/flipper-ck42x-passvault",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Access Audit",
               "description": "Audit NFC, RFID, and HID iCLASS access-control cards. Detects DESFire EV1/EV2/EV3, MIFARE Classic/Plus SL1-SL3, NTAG, EM4100, HID iCLASS Legacy, HID Seos, and more. Instant risk score with per-card advice.",
               "author": "Matthew Kayne",
@@ -9451,6 +10165,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/animation_switcher",
                 "github": "https://github.com/lsalik2/FlipperAnimationSwitcher",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "App Grid",
+              "description": "Browse and launch apps from your SD card in multiple layouts.",
+              "author": "Kookiejarz",
+              "authorUrl": "https://github.com/Kookiejarz",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/app_grid",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/Kookiejarz/flipper-app-grid/blob/-/app",
+              "links": {
+                "official": "https://lab.flipper.net/apps/app_grid",
+                "github": "https://github.com/Kookiejarz/flipper-app-grid/blob/-/app",
                 "community": ""
               }
             },
@@ -9629,17 +10364,17 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
-              "name": "CK42X PassVault",
-              "description": "CK42X.com PIN-gated encrypted password vault with RNG generation and opt-in HID password typing.",
-              "author": "CK42X",
-              "authorUrl": "https://github.com/CK42X",
+              "name": "Claude Viewer",
+              "description": "Your Claude plan limits and reset countdowns. Needs a free helper on your computer.",
+              "author": "tommfr38",
+              "authorUrl": "https://github.com/tommfr38",
               "rating": "",
-              "officialUrl": "https://lab.flipper.net/apps/ck42x_passvault",
+              "officialUrl": "https://lab.flipper.net/apps/claude_viewer",
               "communityUrl": "",
-              "repoUrl": "https://github.com/lordbuffcloud/flipper-ck42x-passvault",
+              "repoUrl": "https://github.com/tommfr38/claude-viewer",
               "links": {
-                "official": "https://lab.flipper.net/apps/ck42x_passvault",
-                "github": "https://github.com/lordbuffcloud/flipper-ck42x-passvault",
+                "official": "https://lab.flipper.net/apps/claude_viewer",
+                "github": "https://github.com/tommfr38/claude-viewer",
                 "community": ""
               }
             },
@@ -9714,7 +10449,7 @@
               ],
               "sourceIcons": "🏛️",
               "name": "Codex Quotas",
-              "description": "Work and Codex usage over USB",
+              "description": "Shared ChatGPT and Codex quota",
               "author": "MrOlim7",
               "authorUrl": "https://github.com/MrOlim7",
               "rating": "",
@@ -9818,6 +10553,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Daily Quests",
+              "description": "Daily quests with XP and leveling",
+              "author": "Komorowski Adam",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/daily_quests",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/komorowskiadam/Flipper-Daily-Quests",
+              "links": {
+                "official": "https://lab.flipper.net/apps/daily_quests",
+                "github": "https://github.com/komorowskiadam/Flipper-Daily-Quests",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "DCF77 Clock Spoof",
               "description": "Spoof a DCF77 time signal with a selectable time on the RFID antenna and the A4 GPIO pin",
               "author": "Molodos",
@@ -9871,6 +10627,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/dcf77",
                 "github": "https://github.com/arha/flipper-dcf77",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Dr.MosFET Calc",
+              "description": "Scientific, electronics and programmer calculator",
+              "author": "Dr.MosFET",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/drmosfet_calculator",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/kamylwnb/drmosfet_calculator",
+              "links": {
+                "official": "https://lab.flipper.net/apps/drmosfet_calculator",
+                "github": "https://github.com/kamylwnb/drmosfet_calculator",
                 "community": ""
               }
             },
@@ -10060,6 +10837,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/fire_string",
                 "github": "https://github.com/RyanAboueljoud/Fire-String",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Flashcards",
+              "description": "Study with spaced repetition. Imports Anki decks.",
+              "author": "abehs",
+              "authorUrl": "https://github.com/abehs",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/flashcards",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/abehs/flashcards/blob/-/flashcards",
+              "links": {
+                "official": "https://lab.flipper.net/apps/flashcards",
+                "github": "https://github.com/abehs/flashcards/blob/-/flashcards",
                 "community": ""
               }
             },
@@ -10511,6 +11309,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "GPU nvtop",
+              "description": "Live USB GPU monitor (nvtop-style)",
+              "author": "Juan Quirino (@1quirino)",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/nvtop_view",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/1quirino/flipper-nvtop/blob/-/app",
+              "links": {
+                "official": "https://lab.flipper.net/apps/nvtop_view",
+                "github": "https://github.com/1quirino/flipper-nvtop/blob/-/app",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Guitar Chords",
               "description": "Browse guitar chord diagrams and practice chord progressions with a built-in metronome.",
               "author": "KingBoa / NoodleNugget.com",
@@ -10858,6 +11677,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/lishi",
                 "github": "https://github.com/evillero/lishi",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "LLM",
+              "description": "Ask questions to tiny language models that run on the Flipper",
+              "author": "@goabonga",
+              "authorUrl": "https://github.com/goabonga",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/llm",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/goabonga/flipper-llm",
+              "links": {
+                "official": "https://lab.flipper.net/apps/llm",
+                "github": "https://github.com/goabonga/flipper-llm",
                 "community": ""
               }
             },
@@ -11645,6 +12485,27 @@
                 "official"
               ],
               "sourceIcons": "🏛️",
+              "name": "Solar Compass",
+              "description": "Find cardinal directions using the Sun",
+              "author": "Ilya Kvit",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/solar_compass",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/iliakvit/solar_compass",
+              "links": {
+                "official": "https://lab.flipper.net/apps/solar_compass",
+                "github": "https://github.com/iliakvit/solar_compass",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
               "name": "Staff Time Clock",
               "description": "Staff time-clock using NFC, RFID or iButton badges, logging to a CSV timesheet.",
               "author": "Vladyslav Pereverzyev",
@@ -12013,6 +12874,27 @@
               "links": {
                 "official": "https://lab.flipper.net/apps/wildboar_lab",
                 "github": "https://github.com/WildBoar-Lab/WildBoar-Lab",
+                "community": ""
+              }
+            },
+            {
+              "section": "Tools",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "WildBoar Link",
+              "description": "Network diagnostics with ESP32-S3",
+              "author": "WildBoar Lab",
+              "authorUrl": "",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/wildboar_link",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/WildBoar-Lab/WildBoar-Link",
+              "links": {
+                "official": "https://lab.flipper.net/apps/wildboar_link",
+                "github": "https://github.com/WildBoar-Lab/WildBoar-Link",
                 "community": ""
               }
             },
@@ -12492,6 +13374,27 @@
               "section": "Bluetooth",
               "subsection": "",
               "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "Ring My Phone",
+              "description": "Find your own paired phone by playing its music at full volume",
+              "author": "dwbczd57kt-boop",
+              "authorUrl": "https://github.com/dwbczd57kt-boop",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/ring_my_phone",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/dwbczd57kt-boop/ring-my-phone",
+              "links": {
+                "official": "https://lab.flipper.net/apps/ring_my_phone",
+                "github": "https://github.com/dwbczd57kt-boop/ring-my-phone",
+                "community": ""
+              }
+            },
+            {
+              "section": "Bluetooth",
+              "subsection": "",
+              "sourceBadges": [
                 "community"
               ],
               "sourceIcons": "💎",
@@ -12506,6 +13409,27 @@
               "links": {
                 "official": "",
                 "github": "https://github.com/huuck/FlipperZeroUSBKeyboard",
+                "community": ""
+              }
+            },
+            {
+              "section": "Bluetooth",
+              "subsection": "",
+              "sourceBadges": [
+                "official"
+              ],
+              "sourceIcons": "🏛️",
+              "name": "WiiM Remote",
+              "description": "Bluetooth remote for WiiM streamers and amps",
+              "author": "zuyan9",
+              "authorUrl": "https://github.com/zuyan9",
+              "rating": "",
+              "officialUrl": "https://lab.flipper.net/apps/wiim_remote",
+              "communityUrl": "",
+              "repoUrl": "https://github.com/zuyan9/Flipper-Zero-WiiM-Remote",
+              "links": {
+                "official": "https://lab.flipper.net/apps/wiim_remote",
+                "github": "https://github.com/zuyan9/Flipper-Zero-WiiM-Remote",
                 "community": ""
               }
             }
